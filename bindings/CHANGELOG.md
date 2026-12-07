@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.23.0](https://github.com/leanEthereum/leanVM/compare/bindings-v0.22.0...bindings-v0.23.0) (2026-12-07)
+
+
+### Features
+
+* **formal:** the schemes' API on bytes ([#1037](https://github.com/leanEthereum/leanVM/issues/1037)) ([471cdc5](https://github.com/leanEthereum/leanVM/commit/471cdc5c34bc4b9e51cec6bb7d8bec143f910af8))
+* **formal:** the statement on Lean core alone ([#1048](https://github.com/leanEthereum/leanVM/issues/1048)) ([abddb87](https://github.com/leanEthereum/leanVM/commit/abddb8746fca281c0e8b1a010bd9d46ca62e1908))
+
+
+### Bug Fixes
+
+* **bindings:** write native output pointers without making references ([#1039](https://github.com/leanEthereum/leanVM/issues/1039)) ([90b6036](https://github.com/leanEthereum/leanVM/commit/90b60368c9099a9ed9cf7e02893d3b5b6a087097))
+
+
+### Performance Improvements
+
+* **experimental:** the NEON skip_row interleaves no lanes and adds its terms with xor3_u64 ([#1025](https://github.com/leanEthereum/leanVM/issues/1025)) ([f182361](https://github.com/leanEthereum/leanVM/commit/f18236100a90cc7f1ddfb4cd31185893b75c7fcb))
+
 ## [0.22.0](https://github.com/leanEthereum/leanVM/compare/bindings-v0.21.0...bindings-v0.22.0) (2026-12-06)
 
 
